@@ -1,17 +1,41 @@
-This is your group repo for your final project for COGS108.
+**Short-Form Video Consumption & Sustained Attention Spans**
 
-This repository is private, and is only visible to the course instructors and your group mates; it is not visible to anyone else.
+**Research Question**
+Does the amount of time spent on short-form video content (such as Instagram Reels, YouTube Shorts, or TikToks) have a stronger negative association with attention span in individuals aged 15–24 compared to individuals aged 35–44?
 
-Template notebooks for each component are provided. The numbers on the notebook filenames provides the order things are due.  See the syllabus for the due dates in your quarter.
+**Project Files**
+00-ProjectProposal.ipynb: Initial pitch, research question, and project plan.
 
-You will be graded based solely on the numbered Jupyter notebooks in this repository.  You will recieve your grade and feedback on how to improve via GitHub Issues on this repository. 
+01-DataCheckpoint.ipynb: Initial data loading and cleaning scripts.
 
-We have created a suggested organization for your repo, including directory structures for storing `./data`, `./results`, and for creating `./modules` that your notebooks can import. 
+02-EDACheckpoint.ipynb: Exploratory data analysis, plots, and distribution checks.
 
-Its worth noting that `./data` is for storing local copies of the data, but by default this repo is configured to **not** allow you to store common datafiles in GitHub.  This is because GitHub has low limits on maximum file and repo size.  So instead you would download your data direct from its original provider or from your personal cloud storage. There are scripts inside some of the notebooks to download data from any URL to `./data`.  If you wish to remove this limitation and store small data files directly in your GitHub you should edit your `.gitignore` file.
+03-FinalProject.ipynb: The final report, including data wrangling, statistical testing, and conclusions.
 
-But this is *your* repo. You are free to manage the repo as you see fit, edit this README, add data files anywhere you want, etc. So long as there are the four numbered Jupyter notebooks in place on the due dates with the required information, the rest is up to you. 
+**Our Findings (TL;DR)**
+We expected to see a much worse negative impact on the 15–24 age group due to neural plasticity and high baseline usage. However, after running our analysis and statistical tests, we found no evidence of a stronger negative correlation in the younger group. Short-form media seems to have a similar association with attention levels across both age brackets.
 
-At the final project date there is an option to make your final project visible to others.  If you choose this option your repo will become publicly visible. 
+**Datasets Used**
 
-Also, you are encouraged to share this project after the course and to add it to your portfolio. If your repo is public you may fork it. If it is private you may follow [these instructions](https://docs.google.com/document/d/1_PP-vlsyWjNegGGsmeDB5B-ltjYW1Db14q9dx3HM9e4/edit?usp=sharing)
+Reels/Shorts Consumption vs Attention Span (~12,000 entries tracking age, watch hours, self-reported focus scores, and stress levels).
+
+Screen Time Data (~200 entries looking at screen activity categories and perceived productivity/attention spans).
+
+
+**How to Setup**
+Clone the repo.
+
+Install dependencies: pip install pandas numpy matplotlib seaborn scipy jupyter
+
+Run the Jupyter notebooks in order (00 to 03).
+
+**Group Members**
+Sarthak Kapoor
+
+Jimmy Che
+
+Sri Mente
+
+Alexis Gonzalez
+
+Christian Le
