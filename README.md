@@ -30,6 +30,7 @@ Install dependencies: pip install pandas numpy matplotlib seaborn scipy jupyter
 Run the Jupyter notebooks in order (00 to 03).
 
 **Group Members**
+
 Sarthak Kapoor
 
 Jimmy Che
